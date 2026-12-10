@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/nmims-mumbai-resume-template?ref=github)
 
-![NMIMS Mumbai Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a22-ce5c-7774-9aff-4a0a495bf27d/1796813267825.webp)
+![NMIMS Mumbai Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a22-ce5c-7774-9aff-4a0a495bf27d/1796813267825.webp)
 
 [Download the sample PDF](nmims-mumbai-resume-template.pdf)
 
